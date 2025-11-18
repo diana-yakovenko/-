@@ -1,0 +1,136 @@
+body {
+  box-sizing: border-box;
+  background-color: blanchedalmond;
+  margin: 0;
+  font-size: 22px;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.header {
+  background-color: rgb(243, 113, 73);
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-list {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.logo {
+  width: 120px;
+}
+.header-link {
+  font-size: 24px;
+  font-weight: 700;
+  color: blanchedalmond;
+}
+.header-link:hover,
+.header-link:focus {
+  color: rgb(245, 193, 114);
+}
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+.hero-img {
+  width: 550px;
+}
+.hero-title{
+  font-size: 48;
+  color:rgb(81, 34, 24);
+}
+.dough-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+.dough-title{
+  color: rgb(81, 34, 24);
+}
+.dough-img{
+  width: 550px;
+}
+.dough{
+  background-color: rgb(248, 152, 87);
+}
+.filling-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+.filling-img{
+   width: 550px
+}
+.filling-title{
+  color: rgb(81, 34, 24);
+}
+.filling-list{
+  color: rgb(81, 34, 24);
+}
+.filling-text{
+  color: rgb(81, 34, 24);
+}
+.dough-text{
+  color: rgb(81, 34, 24);
+}
+.hero-text{
+  color: rgb(81, 34, 24);
+}
+ul{
+  color: rgb(131, 23, 23);
+}
+span{
+  color: brown;
+}
+/*second lesson*/
+
+.dough-img {
+  width: 550px;
+}
+.hero-img {
+  width: 550px;
+}
+.logo {
+  width: 120px;
+}
+.footer-img {
+  display: block;
+  width: 48px;
+}
+.footer {
+  background-color: rgb(247, 175, 21);
+  padding: 10px 0;
+  color: rgb(252, 247, 202);
+}
+.footer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.filling-img {
+  display: block;
+  width: 550px;
+}
+.filling-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
